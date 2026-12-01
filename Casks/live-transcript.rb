@@ -1,6 +1,6 @@
 cask "live-transcript" do
-  version "1.5.0"
-  sha256 "4aa602236c516e823d0750801e00dc6813da81e6bc1df5594f19855234432c76"
+  version "1.6.0"
+  sha256 "fc489838cc501bb9e81ba793c08da32da92f7f88b1c3a91d00ba6d3dbfcdd989"
 
   url "https://livetranscript.polytopic.systems/downloads/Live-Transcript-#{version}.dmg"
   name "Live Transcript"
