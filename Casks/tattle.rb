@@ -1,16 +1,16 @@
-# Homebrew cask for Tattle (https://tattle.polytopic.systems/). Cask reference: https://docs.brew.sh/Cask-Cookbook
+# Homebrew cask for Tattle (https://tattle.online/). Cask reference: https://docs.brew.sh/Cask-Cookbook
 #
 # The line contract (README, "For maintainers"): exactly one `version "…"` line and exactly one `sha256 "…"` line,
 # each indented two spaces, and no on_arm/on_intel blocks with versions of their own. Tattle's release command
 # (Tools/ship.sh in the app's repository) replaces those two lines and nothing else; the URL is built from `version`.
 cask "tattle" do
-  version "1.2.0"
-  sha256 "04215787491790b652946fb1423a634b9b79153c155d7ffe95afc6d181a6a31b"
+  version "1.3.0"
+  sha256 "3d82704a73fa27c2ddccfa29c8e88c2a16e33c9f1ae0ca9b057801c711006a03"
 
   url "https://tattle.polytopic.systems/downloads/Tattle-#{version}.dmg"
   name "Tattle"
   desc "Network monitor and firewall that shows which apps connect where"
-  homepage "https://tattle.polytopic.systems/"
+  homepage "https://tattle.online/"
 
   # Reads sparkle:shortVersionString from the update feed, so it compares 1.0.3-style versions, not builds.
   livecheck do
