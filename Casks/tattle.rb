@@ -4,8 +4,8 @@
 # each indented two spaces, and no on_arm/on_intel blocks with versions of their own. Tattle's release command
 # (Tools/ship.sh in the app's repository) replaces those two lines and nothing else; the URL is built from `version`.
 cask "tattle" do
-  version "1.4.0"
-  sha256 "24db2ae23ceaf210695003de0df1b0c15d4f42a52d139fbcdd88fb9a9f83cca0"
+  version "1.4.3"
+  sha256 "cd8e16fafe48684fe0d96a0d49c5882ca7fe502c907553e2f39b2d4a0d05abb6"
 
   url "https://tattle.polytopic.systems/downloads/Tattle-#{version}.dmg"
   name "Tattle"
